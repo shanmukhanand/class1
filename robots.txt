@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shanmukhanand.github.io/class1/sitemap.xml
