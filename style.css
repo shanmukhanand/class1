@@ -61,7 +61,11 @@ h1{font-size:clamp(28px,5vw,44px);letter-spacing:-.03em;line-height:1.1;margin:0
 .langs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.8rem}
 .langs section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1rem}.langs h3{margin:.6rem 0 .2rem;font-size:17px}
 ul.ws{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}ul.ws a{display:inline-block;background:#fff;border:2px solid var(--purple);border-radius:11px;padding:7px 12px;text-decoration:none;font-weight:700}
-nav.pn{display:flex;justify-content:space-between;margin:1.5rem 0}
+.player{display:grid;grid-template-columns:96px minmax(0,1fr) 96px;gap:12px;align-items:center}
+.player .stage{width:100%;max-width:calc((100vh - 230px) * 16 / 9);min-width:min(100%,420px);margin:0 auto}
+.player .prev{grid-column:1;grid-row:1}.player .next{grid-column:3;grid-row:1}.player .stage{grid-column:2;grid-row:1}
+.pnbtn{display:flex;flex-direction:column;align-items:center;gap:4px;background:#fff;border:2px solid var(--purple);border-radius:14px;padding:16px 6px;text-decoration:none;font-weight:800;font-size:14px;text-align:center}
+.pnbtn b{font-size:28px;line-height:1}.pnbtn:hover{background:var(--purple);color:#fff}
 footer{border-top:1px solid var(--line);text-align:center;font-size:13px;color:var(--muted);padding:22px 18px}
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.hero{gap:20px}}
 @media(max-width:700px){.nav{padding:10px 16px}.navlinks{gap:13px;font-size:12px}.brand{font-size:14px}
@@ -70,4 +74,6 @@ footer{border-top:1px solid var(--line);text-align:center;font-size:13px;color:v
 .grid{gap:11px}.cardbody{padding:10px 11px 13px}.cardbody h3{font-size:15px}.meta{font-size:12px}.steps{grid-template-columns:1fr}
 .chapter{padding:2px 13px}.chapter summary{font-size:16px}.lesson{grid-template-columns:120px 1fr;gap:12px}.lesson h3{font-size:16px}
 .controls{grid-column:1/-1;flex-direction:row}.controls .btn{flex:1}}
+@media(max-width:700px){.player{grid-template-columns:1fr 1fr;gap:10px}.player .stage{grid-column:1/-1;grid-row:1;min-width:0;max-width:100%}
+.player .prev{grid-column:1;grid-row:2}.player .next{grid-column:2;grid-row:2}.pnbtn{flex-direction:row;justify-content:center;padding:10px}.pnbtn b{font-size:20px}}
 @media(max-width:430px){.lesson{grid-template-columns:1fr}.actions .btn{flex:1}}
